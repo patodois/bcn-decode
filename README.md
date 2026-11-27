@@ -1,4 +1,4 @@
-# bcn-decode
+<h1 align="center"><img src="docs/title.png" alt="bcn-decode" width="432"></h1>
 
 bcn-decode decodes BC1, BC2, BC3, BC4, BC5, BC6H and BC7 block-compressed textures for Rust graphics and game developers.
 
